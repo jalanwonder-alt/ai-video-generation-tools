@@ -23,6 +23,14 @@ A curated list of AI-powered video generation tools for creators, developers, an
 
 Most of these tools are accessible directly from the browser. For quick, high-quality results, [Seedance 2.0 Mini](https://seedancemini.online) is a good entry point — no installation required.
 
+## Related AI Creative Tools
+
+Tools for AI image generation that pair well with video workflows:
+
+| Tool | Description | Link |
+|------|-------------|------|
+| [AI Image Generator](https://ivj.ai) | IVJ is a unified studio with 10+ AI models (Flux, GPT Image, Seedream, Nano Banana) for text-to-image and image editing — useful for generating source frames before video workflows. | [ivj.ai](https://ivj.ai) |
+
 ## Contributing
 
 Feel free to open a PR to add more tools to this list.
