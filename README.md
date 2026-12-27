@@ -18,6 +18,7 @@ A curated list of AI-powered video generation tools for creators, developers, an
 - **[Seedance 2.0 Mini](https://seedancemini.online)** — also supports image-to-video with motion control
 - Wan 2.1 — open-source video model
 - LTX Video — latent diffusion video model
+- [LobbyClip](https://www.lobbyclip.com/) — Generates short Hotel Lobby-style AI duo videos from two uploaded photos.
 
 ## Getting Started
 
