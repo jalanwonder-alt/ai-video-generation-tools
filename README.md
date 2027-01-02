@@ -16,6 +16,7 @@ A curated list of AI-powered video generation tools for creators, developers, an
 ### Image-to-Video
 
 - **[Seedance 2.0 Mini](https://seedancemini.online)** — also supports image-to-video with motion control
+- **[GenPlenty](https://genplenty.com/image-to-video)** — animate an uploaded photo with a motion prompt and preview the credit estimate
 - Wan 2.1 — open-source video model
 - LTX Video — latent diffusion video model
 
